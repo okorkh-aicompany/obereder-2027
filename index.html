@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="de-AT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partner-Angebot LISA × Obereder 2027</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Geist;font-weight:400;font-display:swap;src:url(a/geist-400.woff2) format("woff2")}
+@font-face{font-family:Geist;font-weight:600;font-display:swap;src:url(a/geist-600.woff2) format("woff2")}
+@font-face{font-family:Geist;font-weight:700;font-display:swap;src:url(a/geist-700.woff2) format("woff2")}
+:root{color-scheme:light}
+*{margin:0}
+html,body{height:100%;background:#fff}
+body{font:32px/1.2 Geist,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;overflow:hidden}
+#deck{position:relative;flex:none;width:calc(1920px*var(--z,.5));height:calc(1080px*var(--z,.5));border-radius:16px;overflow:hidden;background:#F5F8FD;box-shadow:0 12px 40px rgba(12,28,66,.16);touch-action:pan-y pinch-zoom}
+.s{position:absolute;inset:0;overflow:hidden;visibility:hidden;background:#F5F8FD}
+.s.on{visibility:visible}
+#cover{background:linear-gradient(120deg,#0067B5 0%,#0083DB 60%,#009AF3 100%)}
+.b{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;transform:scale(var(--z,.5))}
+h1{font-size:96px;font-weight:600}h2{font-size:64px;font-weight:600}h3{font-size:44px;font-weight:600}
+table{width:100%;border-collapse:separate;border-spacing:0}
+th,td{padding:.35em .6em;text-align:left;border-bottom:2px solid #0002}
+table[data-cells] td,table[data-cells] th{border:0}
+table:not([data-cells]) td,table:not([data-cells]) th{padding:22px 20px}
+:root { --tinte:#0B1220; --text:#3F4B5F; --leise:#566378; --canvas:#F5F8FD; --weiss:#FDFEFF; --blau:#009AF3; --tief:#006FBF; --navy:#203C73; --himmel:#6AC9FF; --linie:#CFE3F5; --hell:#DDF0FD; }
+.b > section { font-family:'Geist', Arial, sans-serif; color:var(--text); padding:128px; background:var(--canvas); }
+h1 { font-size:112px; font-weight:700; line-height:1.03; letter-spacing:-3px; margin:0; color:var(--tinte); }
+h2 { font-size:60px; font-weight:700; line-height:1.1; letter-spacing:-1.5px; margin:0; color:var(--tinte); white-space:nowrap; }
+h3 { font-size:36px; font-weight:700; line-height:1.2; margin:0; color:var(--tinte); }
+p { font-size:30px; line-height:1.35; margin:0; }
+.l-lisa { position:absolute; left:108px; top:36px; width:244px; height:102px; }
+.l-oe { position:absolute; left:1582px; top:56px; width:210px; height:61px; }
+.kick { position:absolute; left:128px; top:176px; width:1100px; font-size:26px; font-weight:600; line-height:1.2; color:var(--tief); }
+.titel { position:absolute; left:128px; top:212px; width:1300px; }
+.preis { position:absolute; left:1292px; top:206px; width:500px; font-size:60px; font-weight:700; line-height:1.2; letter-spacing:-1.5px; text-align:right; color:var(--tief); white-space:nowrap; }
+.netto { position:absolute; left:1292px; top:176px; width:500px; font-size:26px; font-weight:600; line-height:1.2; text-align:right; color:var(--tief); }
+.lead { position:absolute; left:128px; top:296px; width:1300px; font-size:32px; line-height:1.35; }
+.fuss { position:absolute; left:128px; top:996px; width:1300px; font-size:24px; line-height:1.3; color:var(--leise); }
+.nr { position:absolute; left:1692px; top:996px; width:100px; font-size:24px; line-height:1.3; text-align:right; color:var(--leise); }
+.klein { font-size:26px; line-height:1.35; color:var(--leise); }
+.karte { position:absolute; box-sizing:border-box; border-radius:24px; background:var(--weiss); border:2px solid var(--linie); padding:36px; }
+.kopf { font-size:38px; font-weight:700; line-height:1.2; letter-spacing:-0.5px; color:var(--tief); }
+.zahl { font-size:60px; font-weight:700; line-height:1.1; letter-spacing:-1.5px; color:var(--tief); }
+@keyframes auf { from { opacity:0; transform:translate(0,28px); } to { opacity:1; transform:translate(0,0); } }
+@keyframes ein { from { opacity:0; } to { opacity:1; } }
+@keyframes wachs { from { opacity:0; clip-path:inset(0 100% 0 0); } to { opacity:1; clip-path:inset(0 0 0 0); } }
+@keyframes trichter { from { opacity:0; transform:translate(0,-46px); } to { opacity:1; transform:translate(0,0); } }
+@keyframes tafel { from { opacity:0; transform:translate(0,70px); } to { opacity:1; transform:translate(0,0); } }
+.a { animation:auf 500ms ease-out both; animation-delay:calc(var(--i,0) * 110ms); }
+.e { animation:ein 600ms ease-out both; animation-delay:calc(var(--i,0) * 110ms); }
+.w { animation:wachs 800ms ease-out both; animation-delay:calc(var(--i,0) * 110ms); }
+.t { animation:trichter 550ms ease-out both; animation-delay:calc(var(--i,0) * 220ms); }
+.tafel { animation:tafel 800ms cubic-bezier(.2,.8,.3,1) both; animation-delay:calc(var(--i,0) * 160ms); }
+.anteil { position:absolute; box-sizing:border-box; top:470px; height:96px; }
+.anteil p { font-size:36px; font-weight:700; line-height:96px; padding:0 0 0 24px; white-space:nowrap; }
+.zl { position:absolute; left:128px; width:350px; font-size:28px; font-weight:600; line-height:52px; color:var(--tinte); white-space:nowrap; }
+.mon { position:absolute; top:336px; width:380px; font-size:30px; font-weight:700; line-height:1.2; color:var(--tief); }
+.bar { position:absolute; box-sizing:border-box; height:52px; border-radius:14px; background:var(--blau); }
+.bar p { font-size:26px; font-weight:600; line-height:52px; padding:0 0 0 20px; white-space:nowrap; color:var(--tinte); }
+.bt { position:absolute; background:var(--canvas); padding:0 10px; font-size:26px; font-weight:600; line-height:52px; color:var(--tinte); white-space:nowrap; }
+.tabelle { position:absolute; left:128px; width:1664px; }
+table { font-size:30px; color:var(--tinte); width:100%; margin:0; border:none; }
+
+.b>section{width:1920px;height:1080px;overflow:hidden;box-sizing:border-box;position:relative;isolation:isolate}
+#cover section{background:none}#cover section>div:first-child{display:none}
+.s:not(.on) .a,.s:not(.on) .e,.s:not(.on) .w,.s:not(.on) .t,.s:not(.on) .tafel{animation:none;opacity:0}
+nav{display:flex;align-items:center;gap:16px;font-size:16px;font-weight:600;color:#203C73}
+nav span{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+nav button{width:44px;height:44px;border:0;border-radius:50%;background:#203C73;color:#fff;cursor:pointer;display:grid;place-items:center}
+nav button:hover{background:#006FBF}nav button:focus-visible{outline:3px solid #6AC9FF;outline-offset:2px}
+nav button:disabled{background:#CFE3F5;cursor:default}
+.s.done .a,.s.done .e,.s.done .w,.s.done .t,.s.done .tafel{animation:none!important;opacity:1!important}
+@media(prefers-reduced-motion:reduce){.s .a,.s .e,.s .w,.s .t,.s .tafel{animation:none!important;opacity:1!important}}
+</style></head><body>
+<main id="deck" aria-label="Präsentation">
+<div class="s on" id="cover" role="group" aria-label="Start"><div class="b"><section lang="de-AT" data-transition="fade">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(120deg,#0067B5 0%,#0083DB 60%,#009AF3 100%)"></div>
+<img class="e" src="a/arme.webp" alt="LISA mit verschränkten Armen" style="position:absolute;left:1130px;top:210px;width:499px;height:870px;object-fit:contain;--i:2">
+<img src="a/lisaw.webp" alt="Logo LISA, Die KI für Ihr Autohaus" style="position:absolute;left:105px;top:38px;width:304px;height:127px">
+<img src="a/oew.webp" alt="Logo Obereder" style="position:absolute;left:1516px;top:60px;width:276px;height:80px">
+<h1 class="a" style="position:absolute;left:128px;top:372px;width:1000px;font-size:104px;color:#FDFEFF">Gemeinsam<br>auftreten 2027</h1>
+<p class="a" style="position:absolute;left:128px;top:632px;width:900px;font-size:36px;color:#FDFEFF;--i:1">Partner-Angebot LISA × Obereder<br>Kampagnen Jänner bis März</p>
+<p style="position:absolute;left:128px;top:960px;width:900px;font-size:24px;color:#FDFEFF">Stand: 23.12.2026<br>Bild enthält KI-generierte Elemente.</p>
+
+</section>
+</div></div>
+<div class="s" id="ueberblick" role="group" aria-label="Auf einen Blick"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">Auf einen Blick</p>
+<h2 class="titel a">20.000 € für drei Monate</h2>
+<p class="lead a" style="--i:1">Vier Bereiche, ein Auftritt: LISA und Obereder sind von Jänner bis März<br>online, auf der Straße und vor Ort gemeinsam sichtbar.</p>
+<div class="anteil w" style="left:128px;width:596px;background:#009AF3;border-radius:24px 0 0 24px;--i:2"><p style="color:#0B1220">36,5 %</p></div>
+<div class="anteil w" style="left:724px;width:286px;background:#6AC9FF;border-radius:0;--i:4"><p style="color:#0B1220">17,5 %</p></div>
+<div class="anteil w" style="left:1010px;width:128px;background:#A9BBD3;border-radius:0;--i:6"><p style="color:#0B1220">6 %</p></div>
+<div class="anteil w" style="left:1138px;width:654px;background:#203C73;border-radius:0 24px 24px 0;--i:8"><p style="color:#FDFEFF">40 %</p></div>
+<div class="a" style="position:absolute;left:128px;top:640px;width:400px;--i:3">
+<div style="width:56px;height:10px;border-radius:5px;background:#009AF3"></div>
+<p class="kopf" style="margin-top:22px;color:#0B1220">Online-Werbung</p>
+<p class="zahl" style="margin-top:8px">7.300 €</p>
+<p class="klein" style="margin-top:14px;font-size:28px">Meta Ads und<br>Google Ads</p>
+</div>
+<div class="a" style="position:absolute;left:552px;top:640px;width:400px;--i:5">
+<div style="width:56px;height:10px;border-radius:5px;background:#6AC9FF"></div>
+<p class="kopf" style="margin-top:22px;color:#0B1220">Außenwerbung</p>
+<p class="zahl" style="margin-top:8px">3.500 €</p>
+<p class="klein" style="margin-top:14px;font-size:28px">City Lights, Billboard<br>und Plakate</p>
+</div>
+<div class="a" style="position:absolute;left:976px;top:640px;width:400px;--i:7">
+<div style="width:56px;height:10px;border-radius:5px;background:#A9BBD3"></div>
+<p class="kopf" style="margin-top:22px;color:#0B1220">Merch</p>
+<p class="zahl" style="margin-top:8px">1.200 €</p>
+<p class="klein" style="margin-top:14px;font-size:28px">Tassen, Notizbücher<br>und Drucksorten</p>
+</div>
+<div class="a" style="position:absolute;left:1400px;top:640px;width:400px;--i:9">
+<div style="width:56px;height:10px;border-radius:5px;background:#203C73"></div>
+<p class="kopf" style="margin-top:22px;color:#0B1220">Events</p>
+<p class="zahl" style="margin-top:8px">8.000 €</p>
+<p class="klein" style="margin-top:14px;font-size:28px">AutoZum und<br>AUTO. KUNDE. ZUKUNFT.</p>
+</div>
+<p class="fuss">Alle Beträge netto. Prozent = Anteil am Gesamtbudget.</p>
+<p class="nr">2</p>
+
+</section>
+</div></div>
+<div class="s" id="nutzen" role="group" aria-label="Unsere Kooperation"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">LISA × Obereder</p>
+<h2 class="titel a">Unsere Kooperation</h2>
+<div class="karte a" style="left:128px;top:340px;width:816px;height:264px;padding:32px 36px;--i:1">
+<p class="kopf">Online</p>
+<h3 style="margin-top:12px;font-size:36px">Beide Logos auf allen Creatives</h3>
+<p style="margin-top:10px;font-size:28px">Dazu ein gemeinsamer Partner-Bereich auf aicompany.at.</p>
+</div>
+<div class="karte a" style="left:976px;top:340px;width:816px;height:264px;padding:32px 36px;--i:3">
+<p class="kopf">Außenwerbung</p>
+<h3 style="margin-top:12px;font-size:36px">LISA und Obereder auf jedem Plakat</h3>
+<p style="margin-top:10px;font-size:28px">City Lights und Billboard in Salzburg, Plakate in Wien.</p>
+</div>
+<div class="karte a" style="left:128px;top:636px;width:816px;height:264px;padding:32px 36px;--i:5">
+<p class="kopf">Merch</p>
+<h3 style="margin-top:12px;font-size:36px">Beide Logos auf Tassen und Notizbüchern</h3>
+<p style="margin-top:10px;font-size:28px">Für die Events im Jänner und für Kunden.</p>
+</div>
+<div class="karte a" style="left:976px;top:636px;width:816px;height:264px;padding:32px 36px;--i:7">
+<p class="kopf">Events</p>
+<h3 style="margin-top:12px;font-size:36px">Gemeinsam auf zwei Events in Salzburg</h3>
+<p style="margin-top:10px;font-size:28px">Obereder als Partner in Präsentationen und auf der Sponsorenwand.</p>
+</div>
+<p class="nr">3</p>
+
+</section>
+</div></div>
+<div class="s" id="meta" role="group" aria-label="Meta Ads"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">1 · Online-Werbung</p>
+<h2 class="titel a">Meta Ads: von der Anzeige zum Kunden</h2>
+<p class="netto a">Budget netto</p>
+<p class="preis a">5.300 €</p>
+<p class="lead a" style="--i:1">Eine Kampagne auf Instagram und Facebook, Jänner bis März</p>
+<div class="a" style="position:absolute;box-sizing:border-box;left:128px;top:384px;width:1664px;height:420px;border-radius:28px;background:linear-gradient(115deg,#203C73 0%,#0067B5 70%,#0083DB 100%);--i:2">
+<p style="position:absolute;left:56px;top:44px;width:1500px;font-size:30px;font-weight:600;color:#A9DEFF">Unser Ziel</p>
+<h3 style="position:absolute;left:56px;top:84px;width:1550px;font-size:64px;line-height:1.15;letter-spacing:-1.5px;color:#FDFEFF">Neue Kunden für LISA</h3>
+</div>
+<div class="t" data-group style="position:absolute;left:184px;top:584px;width:404px;height:164px;--i:1">
+<div  style="position:absolute;left:0;top:0;width:404px;height:164px;background:#FDFEFF;clip-path:polygon(0% 0%,89% 0%,100% 50%,89% 100%,0% 100%)"></div>
+<p style="position:absolute;left:24px;top:36px;width:336px;font-size:42px;font-weight:700;line-height:1.2;text-align:center;color:#0B1220;white-space:nowrap">Anzeige</p>
+<p style="position:absolute;left:24px;top:92px;width:336px;font-size:26px;line-height:1.3;text-align:center;color:#0B1220;white-space:nowrap">Instagram, Facebook</p>
+</div>
+<div class="t" data-group style="position:absolute;left:566px;top:584px;width:404px;height:164px;--i:2">
+<div  style="position:absolute;left:0;top:0;width:404px;height:164px;background:#FDFEFF;clip-path:polygon(0% 0%,89% 0%,100% 50%,89% 100%,0% 100%,11% 50%)"></div>
+<p style="position:absolute;left:52px;top:36px;width:308px;font-size:42px;font-weight:700;line-height:1.2;text-align:center;color:#0B1220;white-space:nowrap">Website</p>
+<p style="position:absolute;left:52px;top:92px;width:308px;font-size:26px;line-height:1.3;text-align:center;color:#0B1220;white-space:nowrap">aicompany.at</p>
+</div>
+<div class="t" data-group style="position:absolute;left:948px;top:584px;width:404px;height:164px;--i:3">
+<div  style="position:absolute;left:0;top:0;width:404px;height:164px;background:#FDFEFF;clip-path:polygon(0% 0%,89% 0%,100% 50%,89% 100%,0% 100%,11% 50%)"></div>
+<p style="position:absolute;left:52px;top:36px;width:308px;font-size:42px;font-weight:700;line-height:1.2;text-align:center;color:#0B1220;white-space:nowrap">Demo</p>
+<p style="position:absolute;left:52px;top:92px;width:308px;font-size:26px;line-height:1.3;text-align:center;color:#0B1220;white-space:nowrap">online gebucht</p>
+</div>
+<div class="t" data-group style="position:absolute;left:1330px;top:584px;width:404px;height:164px;--i:4">
+<div  style="position:absolute;left:0;top:0;width:404px;height:164px;background:#6AC9FF;clip-path:polygon(0% 0%,89% 0%,100% 50%,89% 100%,0% 100%,11% 50%)"></div>
+<p style="position:absolute;left:52px;top:36px;width:308px;font-size:42px;font-weight:700;line-height:1.2;text-align:center;color:#0B1220;white-space:nowrap">Neue Kunden</p>
+<p style="position:absolute;left:52px;top:92px;width:308px;font-size:26px;line-height:1.3;text-align:center;color:#0B1220;white-space:nowrap">Autohaus, Werkstatt</p>
+</div>
+<div class="a" style="position:absolute;left:128px;top:846px;width:1664px;--i:6">
+<p style="font-size:32px;font-weight:700;color:#0B1220">Inhalte der Anzeigen, immer mit beiden Logos</p>
+<p style="margin-top:6px;font-size:32px;color:#3F4B5F">LISA am Telefon, Kunden-Cases, unsere Partnerschaft</p>
+</div>
+<p class="nr">4</p>
+
+</section>
+</div></div>
+<div class="s" id="anzeigen" role="group" aria-label="Anzeigen"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">1 · Online-Werbung</p>
+<h2 class="titel a">So können die Anzeigen aussehen</h2>
+<img class="t" src="a/lap.webp" alt="Laptop mit einem Facebook-Beitrag: Einfach LISA fragen. LISA hält eine Tafel mit den Logos von Obereder und Castrol." style="position:absolute;left:104px;top:330px;width:972px;height:606px;--i:1">
+<img class="t" src="a/ph1.webp" alt="Smartphone mit einem Instagram-Beitrag: Ihr Telefon läutet. LISA hebt ab." style="position:absolute;left:1112px;top:290px;width:332px;height:660px;--i:3">
+<img class="t" src="a/ph2.webp" alt="Smartphone mit einer Instagram-Story: Ein Anruf. LISA ist dran." style="position:absolute;left:1470px;top:290px;width:332px;height:660px;--i:5">
+<p class="klein e" style="position:absolute;left:104px;top:944px;width:972px;text-align:center;--i:6">Facebook</p>
+<p class="klein e" style="position:absolute;left:1112px;top:944px;width:332px;text-align:center;--i:6">Instagram Feed</p>
+<p class="klein e" style="position:absolute;left:1470px;top:944px;width:332px;text-align:center;--i:6">Instagram Story</p>
+<p class="fuss">Alle Anzeigen sind Beispiele. Bilder enthalten KI-generierte Elemente.</p>
+<p class="nr">5</p>
+
+</section>
+</div></div>
+<div class="s" id="google" role="group" aria-label="Google Ads"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">1 · Online-Werbung</p>
+<h2 class="titel a">Google Ads: von der Suche zur Demo</h2>
+<p class="netto a">Budget netto</p>
+<p class="preis a">2.000 €</p>
+<p class="lead a" style="--i:1;width:1500px">Suchanzeigen bringen Autohaus-Entscheider auf die LISA-Seite, Jänner bis März</p>
+<div class="a" style="position:absolute;left:128px;top:440px;width:500px;--i:2">
+<p class="kopf" style="font-size:42px">Suche</p>
+<p style="font-size:34px;margin-top:32px;color:#0B1220;white-space:nowrap">„KI Telefonassistent Autohaus“</p>
+<p style="font-size:34px;margin-top:28px;color:#0B1220;white-space:nowrap">„Autohaus Anrufe verpasst“</p>
+<p style="font-size:34px;margin-top:28px;color:#0B1220;white-space:nowrap">„KI Mitarbeiterin Autohaus“</p>
+</div>
+<div class="e" style="position:absolute;left:648px;top:560px;width:68px;height:38px;background:#6AC9FF;--i:4;clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%)"></div>
+<div class="karte a" style="left:744px;top:404px;width:532px;height:452px;--i:5">
+<p class="kopf" style="font-size:42px">Anzeige (Beispiel)</p>
+<p class="klein" style="margin-top:22px">Gesponsert · aicompany.at</p>
+<p style="margin-top:8px;font-size:40px;line-height:1.2;font-weight:600;color:#006FBF">LISA: die KI-Mitarbeiterin, die Ihr Autohaus kennt</p>
+<p style="font-size:30px;margin-top:16px">Arbeitet mit dem Wissen aus Ihrem DMS. Jetzt Demo buchen.</p>
+</div>
+<div class="e" style="position:absolute;left:1304px;top:560px;width:68px;height:38px;background:#6AC9FF;--i:7;clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%)"></div>
+<div class="a" style="position:absolute;left:1400px;top:440px;width:392px;--i:8">
+<p class="kopf" style="font-size:42px">LISA-Seite</p>
+<p style="font-size:32px;margin-top:32px;color:#0B1220">aicompany.at mit Partner-Bereich: Obereder steht dort als Partner.</p>
+<p style="font-size:32px;margin-top:28px;color:#0B1220"><b>Ziel:</b> Demo-Anfragen von Autohäusern und Werkstätten</p>
+</div>
+<p class="nr">6</p>
+
+</section>
+</div></div>
+<div class="s" id="banner" role="group" aria-label="Banner-Kampagne"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">2 · Außenwerbung</p>
+<h2 class="titel a">Banner-Kampagne</h2>
+<p class="netto a">Budget netto</p>
+<p class="preis a">3.500 €</p>
+<img class="tafel" src="a/cl1.webp" alt="City Light mit LISA als Dirigentin: 80+ Autohäuser. Perfekt im Takt. Ihr Autohaus als Nächstes? In Partnerschaft mit Obereder und Castrol" style="position:absolute;left:306px;top:306px;width:349px;height:630px;object-fit:contain;--i:1">
+<img class="tafel" src="a/bb.webp" alt="Billboard mit LISA als Dirigentin: 80+ Autohäuser. Perfekt im Takt. Ihr Autohaus als Nächstes? In Partnerschaft mit Obereder und Castrol" style="position:absolute;left:855px;top:306px;width:759px;height:630px;object-fit:contain;--i:2">
+<p class="klein e" style="position:absolute;left:256px;top:942px;width:449px;text-align:center;--i:3">City Light, Salzburg (Beispiel)</p>
+<p class="klein e" style="position:absolute;left:855px;top:942px;width:759px;text-align:center;--i:3">Billboard, Salzburg (Beispiel)</p>
+<p class="fuss">Alle Bilder sind Mock-ups und dienen als Beispiel. Sie enthalten KI-generierte Elemente.</p>
+<p class="nr">7</p>
+
+</section>
+</div></div>
+<div class="s" id="flaechen" role="group" aria-label="Standorte und Kosten"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">2 · Außenwerbung</p>
+<h2 class="titel a">Standorte und Kosten</h2>
+<p class="netto a">Budget netto</p>
+<p class="preis a">3.500 €</p>
+<div class="tabelle a" style="top:350px;--i:1">
+<table data-cells style="font-size:32px;line-height:1.25">
+<colgroup><col style="width:47%"><col style="width:14%"><col style="width:21%"><col style="width:18%"></colgroup>
+<tr><th style="padding:20px;border-bottom:3px solid #6AC9FF;font-weight:600;text-align:left;color:#006FBF">Fläche</th><th style="padding:20px;border-bottom:3px solid #6AC9FF;font-weight:600;text-align:left;color:#006FBF">Anbieter</th><th style="padding:20px;border-bottom:3px solid #6AC9FF;font-weight:600;text-align:left;color:#006FBF">Zeitraum</th><th style="padding:20px;border-bottom:3px solid #6AC9FF;font-weight:600;text-align:right;color:#006FBF">Kosten netto</th></tr>
+<tr><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle"><b>2 City Lights</b><br>Vogelweiderstraße, Salzburg</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle">Progress</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle">07.–27.01.2027</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle;text-align:right"><b>1.533,36 €</b></td></tr>
+<tr><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle"><b>Billboard 16 Bogen</b><br>Vogelweiderstraße 65, stadtauswärts, Salzburg</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle">EPAMEDIA</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle">11.01.–21.02.2027</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle;text-align:right"><b>935,77 €</b></td></tr>
+<tr><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle"><b>Plakate Wien</b><br>bei Speedinvest, Round2 Capital und 3VC</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle">EPAMEDIA</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle">Jänner–März 2027</td><td style="padding:21px 20px;border-bottom:2px solid #CFE3F5;vertical-align:middle;text-align:right"><b>bis 1.000 €</b></td></tr>
+</table>
+</div>
+<p class="a" style="position:absolute;left:128px;top:838px;width:1664px;--i:3"><b>Gebucht sind 2.469,13 € netto.</b><br>Dazu kommen bis zu 1.000 € für Plakate in Wien in der Nähe von Venture-Capital-Fonds.</p>
+<p class="fuss">Das Billboard in der Gnigler Straße gegenüber Porsche zahlt LISA allein. Es ist nicht Teil der Partnerschaft.</p>
+<p class="nr">8</p>
+
+</section>
+</div></div>
+<div class="s" id="merch" role="group" aria-label="Merch"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">3 · Merch</p>
+<h2 class="titel a">Beide Marken auf Tasse und Notizbuch</h2>
+<p class="netto a">Budget netto</p>
+<p class="preis a">1.200 €</p>
+<div class="a" style="position:absolute;left:128px;top:352px;width:560px;--i:1">
+<p style="font-size:120px;font-weight:700;line-height:1;letter-spacing:-4px;color:#006FBF">75</p>
+<p style="margin-top:4px;font-size:38px;font-weight:600;color:#0B1220">Tassen</p>
+</div>
+<div class="a" style="position:absolute;left:128px;top:566px;width:560px;--i:3">
+<p style="font-size:120px;font-weight:700;line-height:1;letter-spacing:-4px;color:#006FBF">75</p>
+<p style="margin-top:4px;font-size:38px;font-weight:600;color:#0B1220">Notizbücher</p>
+</div>
+<p class="a" style="position:absolute;left:128px;top:838px;width:560px;font-size:32px;color:#0B1220;--i:5"><b>Zusammen 150 Stück</b><br>Dazu Drucksorten für beide Events</p>
+<video class="e" src="a/merch.mp4" poster="a/merch.jpg" aria-label="Notizbuch und Tasse mit LISA, dem Text Hi, ich bin LISA! und dem Obereder-Logo. Das Notizbuch dreht sich und zeigt die Rückseite." style="position:absolute;left:832px;top:310px;width:960px;height:661px;object-fit:cover;border-radius:28px;--i:2" muted loop playsinline preload="auto"></video>
+<p class="e" style="position:absolute;box-sizing:border-box;left:1484px;top:338px;width:280px;height:56px;border-radius:28px;background:#203C73;font-size:26px;font-weight:600;line-height:56px;text-align:center;color:#FDFEFF;white-space:nowrap;--i:4">Beispiel, Mock-up</p>
+<p class="fuss">Tasse und Notizbuch sind Mock-ups und dienen als Beispiel. Bild enthält KI-generierte Elemente.</p>
+<p class="nr">9</p>
+
+</section>
+</div></div>
+<div class="s" id="events" role="group" aria-label="Events"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">4 · Events</p>
+<h2 class="titel a">Zwei Auftritte in Salzburg</h2>
+<p class="netto a">Budget netto</p>
+<p class="preis a">8.000 €</p>
+<div class="karte a" style="left:128px;top:336px;width:816px;height:420px;padding:40px;--i:1">
+<p class="zahl">20.–23. Jänner</p>
+<h3 style="margin-top:18px;font-size:38px">AutoZum 2027 (mit Würth)</h3>
+<p class="klein" style="margin-top:8px;font-size:28px">Messezentrum Salzburg</p>
+<p style="margin-top:22px">Am Würth-Stand, Vortrag auf der Innovation Stage am 21.01. um 14:25, dazu zwei Panels.</p>
+<p style="margin-top:22px;font-size:36px;font-weight:700;color:#0B1220">3.000 € netto</p>
+</div>
+<div class="karte a" style="left:976px;top:336px;width:816px;height:420px;padding:40px;--i:3">
+<p class="zahl">20. Jänner</p>
+<h3 style="margin-top:18px;font-size:38px">AUTO. KUNDE. ZUKUNFT. (WKO)</h3>
+<p class="klein" style="margin-top:8px;font-size:28px">Messezentrum Salzburg, Halle 4</p>
+<p style="margin-top:22px">Wir sind Sponsor.<br>Rund 500 Gäste aus der Kfz-Branche sind dabei.</p>
+<p style="margin-top:22px;font-size:36px;font-weight:700;color:#0B1220">5.000 € netto</p>
+</div>
+<div class="a" style="position:absolute;box-sizing:border-box;left:128px;top:788px;width:1664px;height:164px;border-radius:24px;background:#203C73;padding:34px 40px;--i:5">
+<p style="font-size:32px;font-weight:700;color:#6AC9FF">Obereder auf beiden Events</p>
+<p style="margin-top:8px;font-size:30px;color:#FDFEFF;white-space:nowrap">Logo in Präsentationen und auf der Sponsorenwand, Nennung als Partner, gemeinsamer Merch am Stand</p>
+</div>
+<p class="nr">10</p>
+
+</section>
+</div></div>
+<div class="s" id="budget" role="group" aria-label="Budget"><div class="b"><section lang="de-AT" data-transition="fade">
+<img class="l-lisa" src="a/lisa.webp" alt="Logo LISA, Die KI für Ihr Autohaus">
+<img class="l-oe" src="a/oe.webp" alt="Logo Obereder">
+<p class="kick a">Das Budget</p>
+<h2 class="titel a">Alle Kosten im Überblick</h2>
+<div class="tabelle a" style="top:312px;--i:1">
+<table data-cells style="font-size:28px;line-height:1.3">
+<colgroup><col style="width:17%"><col style="width:37%"><col style="width:21%"><col style="width:14%"><col style="width:11%"></colgroup>
+<tr><th style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:left;color:#006FBF;font-weight:600">Bereich</th><th style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:left;color:#006FBF;font-weight:600">Maßnahme</th><th style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:left;color:#006FBF;font-weight:600">Zeitraum</th><th style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:right;color:#006FBF;font-weight:600">Kosten netto</th><th style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:right;color:#006FBF;font-weight:600">Summe</th></tr>
+<tr><td rowspan="2" style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;"><b>Online-Werbung</b></td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">Meta Ads</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">Jänner–März</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;text-align:right;white-space:nowrap;">5.300,00 €</td><td rowspan="2" style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;text-align:right;white-space:nowrap;color:#006FBF;"><b>7.300 €</b></td></tr>
+<tr><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">Google Ads</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">Jänner–März</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:right;white-space:nowrap;">2.000,00 €</td></tr>
+<tr><td rowspan="3" style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;"><b>Außenwerbung</b></td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">2 City Lights, Salzburg</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">07.–27. Jänner</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;text-align:right;white-space:nowrap;">1.533,36 €</td><td rowspan="3" style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;text-align:right;white-space:nowrap;color:#006FBF;"><b>3.500 €*</b></td></tr>
+<tr><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">Billboard, Salzburg</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">11. Jänner–21. Februar</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;text-align:right;white-space:nowrap;">935,77 €</td></tr>
+<tr><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">Plakate Wien</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">Jänner–März</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:right;white-space:nowrap;">bis 1.000,00 €</td></tr>
+<tr><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;"><b>Merch</b></td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">75 Tassen, 75 Notizbücher, Drucksorten</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">ab Jänner</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:right;white-space:nowrap;">1.200,00 €</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;text-align:right;white-space:nowrap;color:#006FBF;"><b>1.200 €</b></td></tr>
+<tr><td rowspan="2" style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;"><b>Events</b></td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">AutoZum 2027 (mit Würth)</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;">20.–23. Jänner</td><td style="padding:11px 20px;border-bottom:2px solid #CFE3F5;text-align:right;white-space:nowrap;">3.000,00 €</td><td rowspan="2" style="padding:11px 20px;border-bottom:3px solid #6AC9FF;vertical-align:middle;text-align:right;white-space:nowrap;color:#006FBF;"><b>8.000 €</b></td></tr>
+<tr><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">AUTO. KUNDE. ZUKUNFT. (WKO)</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;">20. Jänner</td><td style="padding:11px 20px;border-bottom:3px solid #6AC9FF;text-align:right;white-space:nowrap;">5.000,00 €</td></tr>
+<tr style="background:#203C73"><td colspan="3" style="font-size:32px;padding:12px 20px;color:#FDFEFF"><b>Gesamtbudget Jänner bis März 2027</b></td><td colspan="2" style="font-size:32px;padding:12px 20px;text-align:right;color:#FDFEFF"><b>20.000 € netto</b></td></tr>
+</table>
+</div>
+<p class="fuss">* Einzelpositionen 3.469,13 €, gerundet.</p>
+<p class="nr">11</p>
+
+</section>
+</div></div>
+</main>
+<nav aria-label="Folien"><button id="prev" aria-label="Vorherige Folie" disabled><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button><span id="nr" aria-live="polite">1 / 11</span>
+<button id="next" aria-label="Nächste Folie"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4 6 6-6 6"/></svg></button></nav>
+<script>
+{
+const deck=document.getElementById('deck'),all=[...document.querySelectorAll('.s')],prev=document.getElementById('prev'),next=document.getElementById('next'),nr=document.getElementById('nr');
+const calm=matchMedia('(prefers-reduced-motion: reduce)');
+let cur=0,timer=0;
+// Nach der Animation (oder wenn der Browser sie anhält) steht der Inhalt immer sichtbar da
+function settle(){clearTimeout(timer);const s=all[cur];timer=setTimeout(()=>s.classList.add('done'),3200)}
+function go(i){
+  if(i<0||i>=all.length||i===cur)return;
+  all[cur].classList.remove('on','done');all[cur].querySelector('video')?.pause();
+  cur=i;all[cur].classList.add('on');settle();
+  const v=all[cur].querySelector('video');
+  if(v){v.muted=true;if(calm.matches)v.controls=true;else{v.currentTime=0;v.play().catch(()=>{v.controls=true})}}
+  prev.disabled=cur===0;next.disabled=cur===all.length-1;nr.textContent=(cur+1)+' / '+all.length;
+}
+function fit(){const w=innerWidth,h=innerHeight,m=w<700||h<500?12:40;
+  deck.parentNode.style.setProperty('--z',Math.max(.1,Math.min((w-2*m)/1920,(h-64-2*m)/1080,1280/1920)))}
+prev.onclick=()=>go(cur-1);next.onclick=()=>go(cur+1);
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;
+  if(['ArrowRight','PageDown'].includes(e.key)){e.preventDefault();go(cur+1)}
+  else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}});
+let x=null;
+deck.addEventListener('touchstart',e=>{x=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+deck.addEventListener('touchend',e=>{if(x===null)return;const d=e.changedTouches[0].clientX-x;x=null;if(Math.abs(d)>40)go(cur+(d<0?1:-1))},{passive:true});
+addEventListener('resize',fit);fit();settle();
+}
+</script></body></html>
